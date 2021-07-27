@@ -1,1 +1,1 @@
-![diagrama de pescado](https://github.com/Migue2962/SABPPI09/commit/f168062b6cce5d38ea22fb5198ddd4fced165b4d#commitcomment-53557071)
+![](https://user-images.githubusercontent.com/84542318/124999107-1e29fa00-e013-11eb-960a-dbdea3fa4dd0.png)
