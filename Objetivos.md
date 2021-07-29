@@ -1,4 +1,3 @@
-# Objetivos
 ## Objetivo general
 * Realizar...
 ## Objetivos específicos
