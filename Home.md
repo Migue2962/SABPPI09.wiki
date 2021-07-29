@@ -1,6 +1,6 @@
-Aqua & Energy 
+# Aqua & Energy 
 
-Integrantes: 
+## Integrantes: 
 
 * Jerónimo Patiño 
 * Sofia Orduz
