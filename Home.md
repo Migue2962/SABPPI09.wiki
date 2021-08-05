@@ -1,4 +1,4 @@
-# Aqua & Energy 
+# Aqua 
 
 ## Integrantes: 
 
