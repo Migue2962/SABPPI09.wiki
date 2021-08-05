@@ -1,1 +1,1 @@
-App en donde se informe energías alternativas para poder cuidar el planeta, también concientizar sobre el consumo de agua y como el consumo desmedido de agua afecta a los diferentes ecosistemas
+Aqua es una aplicación que busca concientizar a las personas sobre el uso desmedido del agua.
