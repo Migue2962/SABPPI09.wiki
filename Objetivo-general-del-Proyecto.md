@@ -1,0 +1,2 @@
+Objetivo general: 
+El objetivo general de nuestro proyecto es poder alcanzar a todas las personas que se quieran informar y quieran concientizar a los demás sobre la importancia de la escasez de agua así que el objetivo general seria poder llegar a eso queremos llegar 
