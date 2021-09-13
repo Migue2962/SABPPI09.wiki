@@ -1,1 +1,1 @@
-Aqua es una aplicación que busca concientizar a las personas sobre el uso desmedido del agua.
+Aqua es una pagina web que busca concientizar a las personas sobre el uso desmedido del agua.
