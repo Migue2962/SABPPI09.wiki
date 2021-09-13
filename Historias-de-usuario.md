@@ -1,3 +1,3 @@
 # Declaración de los interesados
 
-(falta agregar el archivo :u)
+-[Archivo](https://github.com/Migue2962/SABPPI09/blob/main/descripcion%20de%20los%20interesados.xlsx) :)
