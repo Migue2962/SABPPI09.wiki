@@ -1,1 +1,0 @@
-[pagina oficial aqua](https://pagina.migue2962.repl.co)(en construccion XD)
