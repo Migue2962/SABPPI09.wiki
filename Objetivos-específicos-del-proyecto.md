@@ -1,3 +1,10 @@
+# Corregir la redacción de los objetivos 
+Los objetivos se redactan comenzando con infinitivos (definir, distinguir, registrar, identificar).
+Deben ser claros y concisos.
+Deben plantear posibilidades realizables.
+Se enfocan en logros y no en procesos o actividades.
+
+
 # Objetivo especifico #1 
 El primer objetivo especifico que tiene nuestro proyecto es poder llegar a la mayoría de personas que se puedan y que estén interesadas en el cuidado del agua 
 
