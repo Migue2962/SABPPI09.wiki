@@ -1,2 +1,4 @@
 Objetivo general: # Corregir redacción
-El objetivo general de nuestro proyecto es poder alcanzar a todas las personas que se quieran informar y quieran concientizar a los demás sobre la importancia de la escasez de agua así que el objetivo general seria poder llegar a eso queremos llegar 
+Corregido 
+
+Diagnosticar el consumo de agua de una comunidad y conociendo los resultados y cuanto se gasta en un periodo de tiempo determinado como por ejemplo un mes, a partir de ahí se definiria si su consumo es alto, bajo o normal, tambien es nuestro objetivo concientizar a las demás personas sobre el consumo de agua en su comunidad y que pueden y deberían hacer para mejorarlo y ayudar el planeta.
