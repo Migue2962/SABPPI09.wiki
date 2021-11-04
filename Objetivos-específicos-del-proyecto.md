@@ -6,11 +6,10 @@ Se enfocan en logros y no en procesos o actividades.
 
 
 # Objetivo especifico #1 
-El primer objetivo especifico que tiene nuestro proyecto es poder llegar a la mayoría de personas que se puedan y que estén interesadas en el cuidado del agua 
-
+Identificar las falencias por las cuales el consumo desmedido de agua es uno de los mayores peligros para la humanidad, para el medio ambiente, para los animales y los otros seres vivos que habitan el planeta
 
 # Objetivo especifico #2 
-el segundo objetivo especifico que tenemos es que las personas puedan ingresar sus consumos de agua los cuales vienen incluidos en su factura de servicios públicos el cual viene en metros cúbicos de agua y puedan saber si están consumiendo lo recomendado o están consumiendo mas de lo recomendado y estén gastando mas agua de mas 
-
+Registrar los consumos de agua de las personas ayudando asi el medio ambiente y concientizando a las personas del planeta a no gastar demasiada agua, no mas de la necesaria
+ 
 # Objetivo especifico #3 
-El tercer objetivo especifico que nuestro proyecto posee es poder hacer saber a la gente con información de confianza sobre el consumo de agua en la tierra y como el consumo desmedido de esta misma afecta a todo el planeta tanto a especies humanas como animales y que estamos consumiendo mas de lo que el planeta puede producir 
+Distinguir a las personas que con su consumo de agua medido y dosificado logren aportar su grano de arena al cuidado del planeta tierra y todos los que lo habitamos, ya seamos animales, plantas, personas, todos necesitamos del agua para sobrevivir 
