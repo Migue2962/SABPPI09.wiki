@@ -1,5 +1,5 @@
 # Visión
-es un proyecto, para todo publico, que busca informar a las personas del desperdicio de agua y los problemas que este puede traer, el nombre del proyecto es Aqua y es una pagina web, que buscara que toda persona que entre a esta salga bien informada, la pagina ayudara a la concientización de las personas.
+A futuro, lo que queremos es concientizar a el mayor número de personas que podamos sobre el consumo de agua y la escacez de este vital líquido, lo que queremos como equipo es poder ayudar a el planeta haciendo a las personas pensar y reflexionar sobre el hecho que nos puede llevar a una posible extinción
 
 # Tablero de visión del producto 
 
