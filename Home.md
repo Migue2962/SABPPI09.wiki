@@ -2,8 +2,7 @@
 
 ## Integrantes: 
 
-* Jerónimo Patiño 
-* Sofia Orduz
-* Miguel Altamiranda 
-* Camila Arenas 
-
+* Miguel Ángel Altamiranda López
+* María Camila Arenas Escobar
+* Sofia Orduz Mercado
+* Jerónimo Patiño Londoño
