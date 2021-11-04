@@ -1,12 +1,3 @@
-# Corregir la redacción de los objetivos 
-Los objetivos se redactan comenzando con infinitivos (definir, distinguir, registrar, identificar).
-Deben ser claros y concisos.
-Deben plantear posibilidades realizables.
-Se enfocan en logros y no en procesos o actividades.
-
-Corregido
-
-
 # Objetivo especifico #1 
 Identificar las falencias por las cuales el consumo desmedido de agua es uno de los mayores peligros para la humanidad, para el medio ambiente, para los animales y los otros seres vivos que habitan el planeta
 
