@@ -9,3 +9,4 @@
 * No podemos calcular el consumo de cada persona en el mundo y si pudiéramos hacerlo  recopilar tantos datos seria algo de lo que no tenemos ni la capacidad ni la tecnología  
 
 * Cada país es diferente en su modo de catalogar el consumo de agua por lo que solo sabríamos los estándares de Colombia, de ser de otro país necesitaríamos saber los estándares de ese país para saber si su consumo esta bien o no.
+
